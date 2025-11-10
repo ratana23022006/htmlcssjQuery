@@ -1,0 +1,384 @@
+h1,h2,p,ul{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+div{
+    box-sizing: border-box;
+}
+.bar1{
+    background-color: #333;
+    
+}
+.menu ul li {
+    float: left;
+    position: relative;
+    
+}
+.menu ul li a{
+    display: block;
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+} 
+.menu ul li a:hover{
+    background-color: aquamarine;
+    color: black;
+}
+.menu ul li .sub-menu{
+    position: absolute;
+    background-color: gray;
+    box-shadow: 1px 1px 5px 0 #ccc;
+    color: black;
+    width: 250px;
+    display: block;
+    display: flex;
+    flex-direction: column;
+    display: none; 
+    top: 100%;
+    left: 0;
+    z-index: 1;
+}
+.menu ul li .sub-menu li{
+    width: 100%;
+    position: relative;
+}
+.menu ul li .sub-menu li a{
+    color: #333;
+}
+.menu ul li:hover .sub-menu{
+    display: flex;
+}
+
+
+.menu ul li .sub-menu li ul.sub-menu-1{
+    position: absolute;
+    background-color: orange;
+    box-shadow: 1px 1px 5px 0 #ccc;
+    color: black;
+    width: 250px;
+    display: block;
+    display: flex;
+    flex-direction: column;
+    top: 0;
+    left: 100%;
+    display: none;
+}
+.menu ul li .sub-menu li:hover ul.sub-menu-1{
+    display: block;
+}
+
+.draw-menu{
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100%;
+    background-color: #333;
+    transition: all 0.5s ease-in-out;
+    z-index: 1;
+}
+.draw-menu ul li a{
+    display: block;
+    padding: 20px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    
+}
+.draw-menu ul li a:hover{
+    background-color: aquamarine;
+    color: black;
+}
+.popup{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.233);
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+}
+.left-menu{
+    margin-top: 15px;
+}
+.left-menu>.box{
+    background-color: sienna;
+}
+.left-menu>.box ul li a{
+    padding: 15px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+.left-menu>.box ul li a:hover{
+    background-color: aquamarine;
+    color: black;
+}
+.left-menu>.box ul li a i{
+    float: right;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.left-menu>.box ul li .sub-menu{
+    width: 90%;
+    background-color: black;
+    color: white;
+    margin-left: 5%;
+}
+.slide-container{
+    margin-top: 15px;
+    height: 432px;
+}
+.slide-container>.box{
+    width: 100%;
+    height: 100%;
+    background-color: deeppink;
+    position: relative;
+}
+.btnSlide{
+    position: absolute;
+    padding: 8px;
+    background-color: green;
+    top: 50%;
+    color: white;
+    cursor: pointer;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+.btnNext{
+    right: 0;
+}
+.btnBack{
+    left: 0;
+}
+.slide-container>.box>.slide{
+    width: 100%;
+    height: 100%;
+    background-color: pink;
+    float: left;
+    position: relative;
+}
+.slide-container>.box>.slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slide-container>.box>.slide h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: #333;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    transform: translate(-50%, -50%);
+}
+.slide-container>.box>.slide .box1{
+    position:absolute;
+    background-color: red;
+    color: white;
+    font-size: 15px;
+    border-radius: 4px;
+    padding: 5px;
+    top: 10px;
+    left: 10px;
+
+}
+.slide-container>.box>.pagination{
+    position:absolute;
+    background-color: yellow;
+    bottom: 10px;
+    left: 50%;
+    z-index: 1;
+    transform: translateX(-50%);
+}
+.slide-container>.box> .pagination ul li{
+    float: left;
+    width: 25px;
+    height: 25px;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 5px;
+    background-color: black;
+}
+.slide-container>.box> .pagination ul li.active{
+    background-color: green;
+    color: black;
+
+}
+
+.item-box{
+    height: 300px;
+    /* background-color: orange; */
+    margin-top: 15px;
+    padding: 0 5px;
+}
+.item-box >.box{
+    height: 100%;
+    background-color: orange;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+.item-box >.box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease-in-out;
+}
+.item-box >.box h1{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    background-color: #eee;
+    font-size: 18px;
+    padding: 10px;
+    color: black;
+    transform: translateX(-50%);
+    font-weight: bold;
+}
+.item-box>.box:hover img{
+    transform: scale(1.1);
+}
+
+.popup2{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.295);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+.popup2>.frm-viem-img{
+    width: 80%;
+    height: 90%;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup2>.frm-viem-img img{
+    width: 50%;
+    height: 100%;
+}
+.popup2>.frm-viem-img>.btn-close-img{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+.popup2>.frm-viem-img>.btn-close-img:hover{
+    opacity: 1;
+}
+.friend-box{
+    width: 260px;
+    height: 350px;
+    background-color: #333;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    overflow-y: scroll;
+   
+}
+.friend-box ul li{
+    width: 100%;
+    height: 55px;
+    /* background-color: white; */
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 20px;
+}
+.friend-box ul li img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.friend-box ul li span{
+    color: white;
+}
+.friend-box ul li:hover{
+    background-color: black;
+}
+.friend-box h1{
+    background-color: orange;
+    font-size: 18px;
+    color: white;
+    padding: 10px;
+    border-bottom:1px solid #000 ;
+    cursor: pointer;
+}
+
+.chat-container{
+    /* background-color: #000; */
+    right: 290px;
+    bottom: 10px;
+    position: fixed;
+    z-index: 1;
+    
+} 
+.chat-box{
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    box-shadow: 1px 1px 5px 0 #555;
+    border-radius: 5px;
+    float: left;
+    margin-left: 5px;
+    overflow: hidden;
+    
+}
+.chat-box>.chat-head{
+    width: 100%;
+    height: 40px;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+    padding-left: 5px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.chat-box>.chat-head img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* margin: 3px 0; */
+}
+.chat-box>.chat-head span{
+    color: white;
+    font-size: 18px;
+    margin-left: 7px;
+}
+.chat-box>.chat-head>.btn-close{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    opacity: 0.7;   
+}
+.chat-box>.chat-head>.btn-close:hover{
+    opacity: 1;
+}
